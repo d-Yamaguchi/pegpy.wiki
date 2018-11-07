@@ -9,3 +9,6 @@
 ### time complexity of a parsing expression
 * PEG のgrammar をかく or 見つける
 * training dataは はb4/swoppの下にある
+
+## 最適化
+* canonicalTree2Kernelの再帰部分
