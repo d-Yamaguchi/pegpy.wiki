@@ -1,5 +1,8 @@
 # What should I do next
 
+## debug
+* 畳み込み層の次元バグ
+
 ## Unit test
 * ast2canotree
 * canotree2kerneltree
