@@ -2,6 +2,11 @@ Welcome to the pegpy wiki!
 
 # Just A MEMORANDUM
 
+## about a dimension of the Weight Matrix
+* a weight matrix for convolution has a shape (feature_detector, feature_demention)
+where, feature_detector denotes the size of a representation vector and feature_demention denotes the size of one hot vector.
+* restriction: feature_detector >> feature_demention
+
 ## CanonicalTree Class
 ### Parameters
 * numberOfSiblings (:int) denotes the number of the siblings
