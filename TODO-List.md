@@ -1,8 +1,7 @@
 # What should I do next
 
 ## debug
-* 畳み込み層の次元バグ--> tensolflowのテンソルとnp.arrayを掛け算してる
-* agg_layer
+* code vector をfloat64にする
 
 ## Unit test
 * tbcnn
